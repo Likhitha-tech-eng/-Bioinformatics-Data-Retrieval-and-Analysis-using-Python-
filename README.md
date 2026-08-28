@@ -17,8 +17,8 @@ Data was collected from public biological databases using API-based search queri
 
 ## Tools Used
 - Python
-- Biopython (if used in your code)
-- Pandas (if used)
+- Biopython (used)
+- Pandas (used)
 
 ## Learning Outcome
 This project helped me understand how biological data can be retrieved from online databases and structured using Python for further analysis.
